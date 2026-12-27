@@ -23,12 +23,6 @@ pnpm start      # Run the built CLI (node ./dist/index.mjs)
 pnpm typecheck  # Type-check without emitting (tsc --noEmit)
 ```
 
-## Files that matter
-
-- [src/index.ts](src/index.ts) — CLI entry point with a sample Commander action and `yocto-spinner` demo.
-- [build.config.ts](build.config.ts) — `unbuild` configuration targeting Node 18 (minified ESM output to `dist/`).
-- [package.json](package.json) — Package `bin`, `exports`, and scripts (update `name`, `bin`, and `description` for your own CLI).
-
 ## License
 
 MIT
